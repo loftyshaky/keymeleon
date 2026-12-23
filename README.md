@@ -2,7 +2,7 @@
 
 <a href="https://github.com/loftyshaky/keymeleon/tags"><img src="https://img.shields.io/github/v/tag/loftyshaky/keymeleon?label=Version&color=blue" alt="Version"></a> <img src="https://img.shields.io/badge/AutoHotkey-2.0+-purple.svg" alt="AutoHotkey"> <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-MIT-orange.svg" alt="License: MIT"></a> <img src="https://img.shields.io/github/downloads/loftyshaky/keymeleon/total?label=Downloads%20&color=green" alt="GitHub all releases"> <img src="https://img.shields.io/github/downloads/loftyshaky/keymeleon/latest/total?sort=date&label=Downloads@Latest&color=green" alt="GitHub Release">
 
-Keymeleon is a powerful AutoHotkey script that revolutionizes Windows keyboard layout management. It eliminates the frustration of manual layout switching by providing intelligent automation, customizable hotkeys, and rich audio feedback.
+**Keymeleon** is an AutoHotkey script for Windows that enhances keyboard and window control — pause and minimize games with dedicated hotkeys or combine both actions into a single keystroke, borderless window mode to remove borders from any window, direct layout hotkeys to switch straight to specific layouts, sequential layout cycling to toggle between primary and secondary layouts, audible layout feedback with unique sounds when switching layouts and typing, automatic app-specific layouts that adapt to whatever app you're using, context-sensitive key remapping to bind keys differently per app, layout-universal keyboard shortcuts based on physical key positions rather than layout characters, and advanced macros for complex key sequences with precise timing control.
 
 ## Links
 
@@ -12,6 +12,10 @@ Keymeleon is a powerful AutoHotkey script that revolutionizes Windows keyboard l
 [License](LICENSE.md)
 
 ## Features
+
+**Pause and minimize games** - Minimize unminimizable windows and pause games with dedicated hotkeys. Suspend any running process, or combine both actions to minimize and suspend with a single keystroke. make better
+
+**Borderless window** – Remove borders from any window, making it borderless.
 
 **Direct Layout Hotkeys** - Assign dedicated keys or hotkeys to switch directly to specific layouts. For example, set `Ctrl+Shift+F8` for Dvorak and `Ctrl+Shift+F9` for QWERTY.
 
@@ -26,10 +30,6 @@ Keymeleon is a powerful AutoHotkey script that revolutionizes Windows keyboard l
 **Layout-universal keyboard shortcuts** - Create consistent Windows shortcuts that work based on physical key positions rather than layout-specific characters. Press the same physical keys for Copy, Paste, and Select all etc. regardless of your active layout (QWERTY, Dvorak, etc.).
 
 **Advanced macros** - Create complex key sequences with precise timing control.
-
-**Process minimize and suspend** - Minimize unminimizable windows and pause unpausable games with dedicated hotkeys. Suspend any running process, or combine both actions to minimize and suspend with a single keystroke.
-
-**Borderless window** – Remove borders from any window, making it borderless.
 
 ![settings_window](screenshots/settings_window_en.png)
 
